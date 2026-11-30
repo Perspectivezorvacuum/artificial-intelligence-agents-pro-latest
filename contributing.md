@@ -135,7 +135,7 @@ It ships with orchestration primitives, pluggable LLM providers, robust tooling,
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0EA5E9?style=for-the-badge&logo=openai&logoColor=white&labelColor=0C4A6E)](https://share.google/pvuty3BPdtgQ9Zho9)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0EA5E9?style=for-the-badge&logo=openai&logoColor=white&labelColor=0C4A6E)](https://share.google/TIIY8nY0TyipptyZs)
 
 </div>
 
@@ -151,7 +151,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/pvuty3BPdtgQ9Zho9)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/TIIY8nY0TyipptyZs)
 
 <br>
 
@@ -215,7 +215,7 @@ python my_agent.py
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=openai&logoColor=white&labelColor=14532D)](https://share.google/pvuty3BPdtgQ9Zho9)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=openai&logoColor=white&labelColor=14532D)](https://share.google/TIIY8nY0TyipptyZs)
 
 </div>
 
@@ -564,7 +564,7 @@ Yes — configurable per agent.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=openai&logoColor=black&labelColor=92400E)](https://share.google/pvuty3BPdtgQ9Zho9)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-F59E0B?style=for-the-badge&logo=openai&logoColor=black&labelColor=92400E)](https://share.google/TIIY8nY0TyipptyZs)
 
 **⭐ Star this repository if it helped! ⭐**
 
